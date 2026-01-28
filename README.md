@@ -27,6 +27,12 @@ The output is a static resume page showcasing sections like:
 - Education
 - Contact Details
 
+## Screenshots
+
+![Resume Screenshot 1](screenshot-1.png)
+![Resume Screenshot 2](screenshot-2.png)
+
 ## Author
 Suraj Nath
+
 
